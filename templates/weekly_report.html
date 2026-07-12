@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Weekly Mutual Fund Report</title>
+
+<style>
+
+body{
+
+font-family:Arial,sans-serif;
+
+background:#f3f5f7;
+
+padding:30px;
+
+}
+
+.container{
+
+max-width:900px;
+
+margin:auto;
+
+background:white;
+
+border-radius:12px;
+
+padding:30px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.15);
+
+}
+
+.header{
+
+background:#5B21B6;
+
+padding:25px;
+
+color:white;
+
+border-radius:10px;
+
+}
+
+h1{
+
+margin:0;
+
+}
+
+.metric{
+
+display:inline-block;
+
+width:30%;
+
+padding:15px;
+
+background:#F3F4F6;
+
+margin-top:20px;
+
+border-radius:10px;
+
+text-align:center;
+
+}
+
+table{
+
+width:100%;
+
+border-collapse:collapse;
+
+margin-top:25px;
+
+}
+
+th{
+
+background:#5B21B6;
+
+color:white;
+
+padding:10px;
+
+}
+
+td{
+
+padding:10px;
+
+border-bottom:1px solid #ddd;
+
+}
+
+.footer{
+
+margin-top:30px;
+
+color:gray;
+
+font-size:13px;
+
+text-align:center;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<h1>Bluestock Weekly Mutual Fund Report</h1>
+
+<p>{{date}}</p>
+
+</div>
+
+<div class="metric">
+
+<h2>{{total_funds}}</h2>
+
+Funds
+
+</div>
+
+<div class="metric">
+
+<h2>{{avg_return}}</h2>
+
+Average 3Y Return
+
+</div>
+
+<div class="metric">
+
+<h2>{{avg_sharpe}}</h2>
+
+Average Sharpe
+
+</div>
+
+<h2>Top Performing Funds</h2>
+
+{{top_table}}
+
+<div class="footer">
+
+Generated Automatically by Bluestock Analytics
+
+</div>
+
+</div>
+
+</body>
+
+</html>
